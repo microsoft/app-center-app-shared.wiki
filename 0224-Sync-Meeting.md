@@ -1,8 +1,6 @@
 2/24/2017 Sync Meeting
 
-# Agenda
-
-Agenda Update for 2/22/2017
+## Agenda
 
 - Intros from anyone who is joining this effort / meeting for the first time.
 - Gather any open topics / agenda items from meeting attendees.
