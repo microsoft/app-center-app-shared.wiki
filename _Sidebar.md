@@ -1,2 +1,2 @@
 - Home
-- Sync Meetings
+- [Sync Meetings](https://github.com/Microsoft/mobile-center-app-shared/wiki/Sync-Meeting-Details)
